@@ -1,8 +1,8 @@
 {
   "version": "0.1.2",
   "url": "https://github.com/Dawonlee0/slide-ide-releases/releases/download/v0.1.2/Slide-IDE-0.1.2-arm64.zip",
-  "sha256": "5c62d094a51cbd7b664436a9b8de999597aaa197f60e8b3846aee8c436c85c5a",
-  "signature": "xb02yGKGjiW0QB4Gms9XHwxHjBMm2tQbB1oGHZZljLShLRUwIzDmja90OSyvekP7Re2yOwjmnt2+a8638tytBQ==",
+  "sha256": "b9c2d278787e8c68356faec1bfb7652f9ab01f0f09e498f93a83c261c1de4876",
+  "signature": "ncMkbosrj7qTUwAMoNR6Xt257YpeU1FoUHdF1dwSDW8Opuj8aBdnwXAj/GqeA8E7b7KFSyXfs9VLfpYGX42UDA==",
   "notes": "앱 아이콘이 생겼고, 처음 설치용 DMG(끌어 놓아 설치)를 제공합니다. 업데이트가 안 될 때 '설치 파일(DMG) 받기'로 최신 설치 파일을 바로 받습니다.",
   "minVersion": "0.1.0"
 }
