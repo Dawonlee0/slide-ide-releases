@@ -1,8 +1,8 @@
 {
-  "version": "0.1.0",
-  "url": "https://github.com/Dawonlee0/slide-ide-releases/releases/download/v0.1.0/Slide-IDE-0.1.0-arm64.zip",
-  "sha256": "acff94bc8ea9d630d515972a59ac22eda0379b4035dde2fd9c671b8961ad3a48",
-  "signature": "6Swo2D796UZSSTRtfXIT6+rV0S4CpVBjGGpckpWja4H3qKW65jYC3yVFJqcevimsOniuh7L8CKLijwfTx7IkDw==",
-  "notes": "첫 배포. 자동 업데이트를 지원합니다.",
+  "version": "0.1.1",
+  "url": "https://github.com/Dawonlee0/slide-ide-releases/releases/download/v0.1.1/Slide-IDE-0.1.1-arm64.zip",
+  "sha256": "f75c7b724da1eb43bbd8e5cd60de9bdecac9fc9e43c1e4a4961d79b7e47d3fa2",
+  "signature": "u+ipZJtt1cq2xROLbcmt25HfH5tYV0hTSexHyfXp4VEP4l8jdOf9JJhC+4tPHcpWhEP6/tR/4JcUsRA8PNZ9DQ==",
+  "notes": "업데이트 알림을 슬라이드 목록 아래로 옮겼습니다. 배포 스크립트를 고쳤습니다.",
   "minVersion": "0.1.0"
 }
