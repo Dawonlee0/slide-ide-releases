@@ -1,8 +1,8 @@
 {
-  "version": "0.1.5",
-  "url": "https://github.com/Dawonlee0/slide-ide-releases/releases/download/v0.1.5/Slide-IDE-0.1.5-arm64.zip",
-  "sha256": "833fffc91c77a6e1b0b6200329974d8e7ea8ca245eba5504409cd124b8a0d68f",
-  "signature": "QtP0yyOXst5o1BO2nbJQn8sW1qJhCAJFW1vUrbNc/tCaDQSqo0XMGBQwyRgla1zG8ny7fcXUOdGLhDkHaLK7Bg==",
-  "notes": "업데이트를 받아 둔 채 앱을 다시 열면 업데이트가 멈추던 문제를 고쳤습니다.",
+  "version": "0.1.6",
+  "url": "https://github.com/Dawonlee0/slide-ide-releases/releases/download/v0.1.6/Slide-IDE-0.1.6-arm64.zip",
+  "sha256": "75aeb93626945981c6197d98bdc4e23161965738a8953fd12cfa90767ddf9d8a",
+  "signature": "dBGuk450ejON2QcVVA5yTu6UKmoFYQY4AsNExF1+lC7WJMOYu+798TX9fl82vDTggLv/82LqVzQRzjoro+S9Cw==",
+  "notes": "오른쪽 위에 '공유' 버튼이 생겼습니다. 누르면 HTML 파일(어디서나 열림) 또는 PDF로 저장할 수 있습니다(⌘E도 그대로).",
   "minVersion": "0.1.0"
 }
