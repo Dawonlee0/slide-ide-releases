@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "url": "https://github.com/Dawonlee0/slide-ide-releases/releases/download/v0.1.0/Slide-IDE-0.1.0-arm64.zip",
+  "sha256": "acff94bc8ea9d630d515972a59ac22eda0379b4035dde2fd9c671b8961ad3a48",
+  "signature": "6Swo2D796UZSSTRtfXIT6+rV0S4CpVBjGGpckpWja4H3qKW65jYC3yVFJqcevimsOniuh7L8CKLijwfTx7IkDw==",
+  "notes": "첫 배포. 자동 업데이트를 지원합니다.",
+  "minVersion": "0.1.0"
+}
