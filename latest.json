@@ -1,8 +1,8 @@
 {
-  "version": "0.1.3",
-  "url": "https://github.com/Dawonlee0/slide-ide-releases/releases/download/v0.1.3/Slide-IDE-0.1.3-arm64.zip",
-  "sha256": "a75479955f5b96595f0e1377e1c12e9bdd95d162c89dead19abcce040784b0bd",
-  "signature": "+vIrRZb4joXIboQ6tGkYlQfyho6X+uAsqsPALaX1GKXYC84GBJWYOJKMdGcZxrMgCaL1V4DuI9f+0uf05TRPCA==",
-  "notes": "업데이트 실험: 화면 아래에 버전이 표시됩니다.",
+  "version": "0.1.4",
+  "url": "https://github.com/Dawonlee0/slide-ide-releases/releases/download/v0.1.4/Slide-IDE-0.1.4-arm64.zip",
+  "sha256": "8e15e8d31d00229fd913aede7b934873b992c4872994695c803ab1178e0d542a",
+  "signature": "l+QJRKqf03pjGVeQY1x3wLQZqznd+Gh6aaaO130rH6TT7Is2T/qnNaIjM1fOFWoxrS5QonHSbeswv6JRE13nBw==",
+  "notes": "메뉴 Slide IDE > 업데이트 확인…과 설정의 정보·업데이트 항목이 생겼습니다.",
   "minVersion": "0.1.0"
 }
