@@ -1,8 +1,8 @@
 {
-  "version": "0.1.4",
-  "url": "https://github.com/Dawonlee0/slide-ide-releases/releases/download/v0.1.4/Slide-IDE-0.1.4-arm64.zip",
-  "sha256": "8e15e8d31d00229fd913aede7b934873b992c4872994695c803ab1178e0d542a",
-  "signature": "l+QJRKqf03pjGVeQY1x3wLQZqznd+Gh6aaaO130rH6TT7Is2T/qnNaIjM1fOFWoxrS5QonHSbeswv6JRE13nBw==",
-  "notes": "메뉴 Slide IDE > 업데이트 확인…과 설정의 정보·업데이트 항목이 생겼습니다.",
+  "version": "0.1.5",
+  "url": "https://github.com/Dawonlee0/slide-ide-releases/releases/download/v0.1.5/Slide-IDE-0.1.5-arm64.zip",
+  "sha256": "833fffc91c77a6e1b0b6200329974d8e7ea8ca245eba5504409cd124b8a0d68f",
+  "signature": "QtP0yyOXst5o1BO2nbJQn8sW1qJhCAJFW1vUrbNc/tCaDQSqo0XMGBQwyRgla1zG8ny7fcXUOdGLhDkHaLK7Bg==",
+  "notes": "업데이트를 받아 둔 채 앱을 다시 열면 업데이트가 멈추던 문제를 고쳤습니다.",
   "minVersion": "0.1.0"
 }
