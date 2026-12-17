@@ -1,8 +1,8 @@
 {
-  "version": "0.3.1",
-  "url": "https://github.com/Dawonlee0/slide-ide-releases/releases/download/v0.3.1/Slide-IDE-0.3.1-arm64.zip",
-  "sha256": "dd270c135eb701ac8cc4d697a54b6ac18afa6c6383092978d6feb502b39945a2",
-  "signature": "3GBiaoXV+LxN+pLmtxT8p1l2HoBW49lEQJ+M+yP1Nue6r/ge5MTp1saRnIA//mLTKIfb/3EkagU+Xg2bb5/oBg==",
-  "notes": "제작 화면의 슬라이드 미리보기가 캔버스 아래 가로 줄로 옮겨져 캔버스가 넓어졌습니다. 가끔 화면이 비던 문제를 고쳤습니다.",
+  "version": "0.3.2",
+  "url": "https://github.com/Dawonlee0/slide-ide-releases/releases/download/v0.3.2/Slide-IDE-0.3.2-arm64.zip",
+  "sha256": "906d51bd1ab44c97b73bcdf00981535cbb021273e9fa5a6ba36b654245521b69",
+  "signature": "zHlLlg/GmWDBhqKRjaYpOgKY7t+SZx0CeFsq1/y+s79hG9uhb02jKy0HLusxWCPiT8hDhr8hOzvWPrjxLlurDQ==",
+  "notes": "HTML 덱 파일에 들어 있는 발표 효과(스포트라이트·돋보기·레이저·펜·타이머 등)가 앱의 발표에서도 그대로 동작합니다. 이런 덱은 저장해도 스크립트와 오버레이가 바뀌지 않습니다.",
   "minVersion": "0.1.0"
 }
