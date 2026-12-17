@@ -1,8 +1,8 @@
 {
-  "version": "0.3.0",
-  "url": "https://github.com/Dawonlee0/slide-ide-releases/releases/download/v0.3.0/Slide-IDE-0.3.0-arm64.zip",
-  "sha256": "9055bb1d9606b924481f6a2f0798766a1cd3a8f09f56308fd7b8d3374a49377e",
-  "signature": "OxwhWgGc11FOUWLkUOSX4XdU9eZxFlQeWQhBM0fB7P6Q+FRjmcG1p355MiYtLdXaZBJm+ycNzJIOdDqQToCYDw==",
-  "notes": "기획 탭이 생겼습니다: 위 가운데 '기획'에서 발표 기획서를 블록으로 쓰고, 손잡이(⋮⋮)로 끌어 순서를 바꾸고, AI에게 고쳐 달라고 할 수 있습니다. 기획서는 같은 파일에 저장되고 공유할 때는 기본으로 덱만 담깁니다. AI 캐릭터 슬리가 채팅 위에서 작업 상태를 알려 줍니다.",
+  "version": "0.3.1",
+  "url": "https://github.com/Dawonlee0/slide-ide-releases/releases/download/v0.3.1/Slide-IDE-0.3.1-arm64.zip",
+  "sha256": "dd270c135eb701ac8cc4d697a54b6ac18afa6c6383092978d6feb502b39945a2",
+  "signature": "3GBiaoXV+LxN+pLmtxT8p1l2HoBW49lEQJ+M+yP1Nue6r/ge5MTp1saRnIA//mLTKIfb/3EkagU+Xg2bb5/oBg==",
+  "notes": "제작 화면의 슬라이드 미리보기가 캔버스 아래 가로 줄로 옮겨져 캔버스가 넓어졌습니다. 가끔 화면이 비던 문제를 고쳤습니다.",
   "minVersion": "0.1.0"
 }
